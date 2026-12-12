@@ -1,5 +1,6 @@
 Conversor de GLC para a Forma Normal de Chomsky
-DIM0606 - Linguagens Formais e Automatos
+Disciplina: Linguagens Formais e Automatos
+Alunas: Maria Fernanda Magalhaes e Nalanda Eduarda
 
 Compilacao (Linux, g++ com suporte a C++11)
 
@@ -28,12 +29,3 @@ Organizacao
     src/chomsky.*         conversao para a FNC
     src/escrita.*         escrita da gramatica
     src/main.cpp          argumentos, log e sequencia das etapas
-
-Testes (cada NN_nome.txt tem a saida em NN_nome_saida.txt)
-
-    01_basico             exemplo do enunciado
-    02_vazias             producoes vazias, lambda na linguagem
-    03_unitarias          gramatica de expressoes aritmeticas
-    04_inuteis            simbolos improdutivos e inalcancaveis
-    05_linguagem_vazia    L(G) vazia
-    06_nomes_repetidos    a entrada ja usa nomes como S_1, X_1 e T_0
