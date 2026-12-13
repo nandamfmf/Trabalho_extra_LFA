@@ -1,0 +1,9 @@
+Var = {S, T_0, T_1, X_1}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | 0X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> 01
+}

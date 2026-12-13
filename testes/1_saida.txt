@@ -1,0 +1,18 @@
+Var = {S_1, S, A, B, T_0, T_1, X_1, X_2, X_3, X_4, X_5, X_6, X_7}
+Alf = {0, 1}
+inicial: S_1
+Regras: {
+S_1 -> lambda | T_0T_0 | T_0X_1 | T_0X_2 | T_0X_3 | T_1T_1 | T_1X_4 | T_1X_5 | T_1X_6 | AB | T_1X_7 | 0
+S -> T_0T_0 | T_0X_1 | T_0X_2 | T_0X_3 | T_1T_1 | T_1X_4 | T_1X_5 | T_1X_6 | AB | T_1X_7 | 0
+A -> T_1X_7
+B -> 0
+T_0 -> 0
+T_1 -> 1
+X_1 -> AT_0
+X_2 -> ST_0
+X_3 -> SX_1
+X_4 -> BT_1
+X_5 -> BX_6
+X_6 -> ST_1
+X_7 -> T_1T_1
+}

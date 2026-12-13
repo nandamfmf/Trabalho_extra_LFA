@@ -1,6 +1,6 @@
 Conversor de GLC para a Forma Normal de Chomsky
 Disciplina: Linguagens Formais e Automatos
-Alunas: Maria Fernanda Magalhaes e Nalanda Eduarda
+Alunas: Maria Fernanda Magalhaes e Nalanda Eduarda Alves da Silva
 
 Compilacao (Linux, g++ com suporte a C++11)
 

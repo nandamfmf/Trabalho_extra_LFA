@@ -1,0 +1,71 @@
+== gramatica lida ==
+Var = {S, T_0, T_1, X_1}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | 0X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> 01
+}
+
+== sem producoes vazias ==
+Var = {S, T_0, T_1, X_1}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | 0X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> 01
+}
+
+== sem producoes unitarias ==
+Var = {S, T_0, T_1, X_1}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | 0X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> 01
+}
+
+== sem simbolos inuteis ==
+Var = {S, T_0, T_1, X_1}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | 0X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> 01
+}
+
+== terminais isolados ==
+Var = {S, T_0, T_1, X_1, T_2, T_3}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0T_1X_1 | T_2X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> T_2T_3
+T_2 -> 0
+T_3 -> 1
+}
+
+== forma normal de Chomsky ==
+Var = {S, T_0, T_1, X_1, T_2, T_3, X_2}
+Alf = {0, 1}
+inicial: S
+Regras: {
+S -> T_0X_2 | T_2X_1
+T_0 -> 0
+T_1 -> 1
+X_1 -> T_2T_3
+T_2 -> 0
+T_3 -> 1
+X_2 -> T_1X_1
+}
+
