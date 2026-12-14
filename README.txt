@@ -2,7 +2,7 @@ Conversor de GLC para a Forma Normal de Chomsky
 Disciplina: Linguagens Formais e Automatos
 Alunas: Maria Fernanda Magalhaes e Nalanda Eduarda Alves da Silva
 
-Compilacao (Linux, g++ com suporte a C++11)
+Compilacao (Linux, g++ com suporte a C++11), na raiz do projeto
 
     make
 
@@ -19,7 +19,7 @@ Com --verbose, a gramatica obtida apos cada etapa e gravada em
 
 Exemplo
 
-    ./forma_normal --verbose testes/02_vazias.txt saida.txt
+    ./forma_normal --verbose testes/1_vazias.txt saida.txt
 
 Organizacao
 
